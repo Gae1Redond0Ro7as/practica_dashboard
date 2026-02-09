@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopMaster</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Panel de administración</h1>
+        <p>Panel de administración de ShopMaster</p>
+    </header>
+
+    <main>
+        <div>
+            <div class="controles">
+                <div class="barra-busqueda">
+                    <input type="text" id="inputBuscar" placeholder="Buscar producto..." />
+                    <button id="btnBuscar">Buscar</button>
+                </div>
+
+                <div class="filtros">
+                    <select id="selectCategoria">
+                    <option value="">Todas las categorias</option>
+                    </select>
+                    <a href="agregar.html" class="btn-nuevo">Nuevo producto</a>
+                </div>
+            </div>
+            
+            <div class="tabla-container">
+                <table id="tablaProductos">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Imagen</th>
+                            <th>Nombre</th>
+                            <th>Precio</th>
+                            <th>Categoria</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaBody">
+                    </tbody>
+                </table>
+            </div>
+            
+            <div id="loadingState" style="display: none;">
+                <p>Cargando productos</p>
+            </div>
+
+            <div id="emptyState" style="display: none;">
+                <p>No se encontraron productos</p>
+            </div>
+
+            <div class="paginacion" id="paginacion">
+                <button id="btnAnterior">Anterior</button>
+                <span id="infoPagina">Pagina 1 de 1</span>
+                <button id="btnSiguiente">Siguiente</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; ShopMaster | Gael estuvo aqui | datos de <a href="https://dummyjson.com" target="_blank">DummyJSON</a></p>
+    </footer>
+
+    <script src="dashboard.js"></script>  
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Producto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ShopMaster</h1>
+        <p>Editar producto</p>
+    </header>
+
+    <main>
+        <div class="formulario-container">
+            <a href="index.html" class="btn-volver">Volver al Dashboard</a>
+            <div id="loadingForm" style="text-align: center; padding: 20px;">
+                <p>Cargando datos del producto...</p>
+            </div>
+
+            <form id="formEditar" style="display: none;">
+                <div class="campo">
+                    <label for="titulo">Nombre del Producto</label>
+                    <input type="text" id="titulo" required />
+                </div>
+
+                <div class="campo">
+                    <label for="precio">Precio ($)</label>
+                    <input type="number" id="precio" step="0.01" required />
+                </div>
+
+                <div class="campo">
+                    <label for="categoria">Categoría</label>
+                    <input type="text" id="categoria" placeholder="Ej: electronics" required />
+                </div>
+
+                <button type="submit" class="btn-guardar">Actualizar Producto</button>
+            </form>
+
+            <div id="mensaje" style="display: none;"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; ShopMaster | Gael estuvo aqui | datos de <a href="https://dummyjson.com" target="_blank">DummyJSON</a></p>
+    </footer>
+
+    <script src="editar.js"></script>
+    
+</body>
+</html>
